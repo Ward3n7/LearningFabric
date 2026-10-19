@@ -1,0 +1,7 @@
+// 26.3	-999999999-01-01T00:00:00	Tutorial Mod/Block Loot Tables
+4f09b9872173cd235c45c9af4e2f696929ad657b data/tutorialmod/loot_table/blocks/bismuth_block.json
+b4dd69427195ce0f1dcec924ab74db70b35a2a85 data/tutorialmod/loot_table/blocks/bismuth_deepslate_ore.json
+74c1d086106432a8a2bc57695eab9fc4507aad2c data/tutorialmod/loot_table/blocks/bismuth_end_ore.json
+665d2c98082b985185e73a1a2f532ebd5968f9ac data/tutorialmod/loot_table/blocks/bismuth_nether_ore.json
+822ac2427ffcf8a32c56a8c3359f650d3e9139d1 data/tutorialmod/loot_table/blocks/bismuth_ore.json
+30ab3f0cb4b3a64dd880def3443b789a099d8c79 data/tutorialmod/loot_table/blocks/raw_bismuth_block.json

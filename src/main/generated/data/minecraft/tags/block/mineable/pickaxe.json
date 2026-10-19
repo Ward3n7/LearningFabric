@@ -1,0 +1,10 @@
+{
+  "values": [
+    "tutorialmod:bismuth_block",
+    "tutorialmod:raw_bismuth_block",
+    "tutorialmod:bismuth_ore",
+    "tutorialmod:bismuth_deepslate_ore",
+    "tutorialmod:bismuth_nether_ore",
+    "tutorialmod:bismuth_end_ore"
+  ]
+}

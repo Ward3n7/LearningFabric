@@ -1,0 +1,4 @@
+// 26.3	-999999999-01-01T00:00:00	Tutorial Mod/Custom Portal Models and Blockstates (tutorialmod)
+81d6d3da5097cb0bb55a68f67d84e42305a714e6 assets/tutorialmod/blockstates/custom_portal.json
+022cb3c40a9254c464c40fd8161f560e134c700d assets/tutorialmod/models/block/custom_portal_ew.json
+21d1c148baf21c88dbdc069a789eed43f0c6399d assets/tutorialmod/models/block/custom_portal_ns.json

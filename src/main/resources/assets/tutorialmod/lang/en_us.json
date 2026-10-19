@@ -1,0 +1,32 @@
+{
+
+
+  "item.tutorialmod.fluorite": "Fluorite",
+  "item.tutorialmod.fluorite_raw": "Raw Fluorite",
+  "item.tutorialmod.firestick": "Fire Stick",
+  "item.tutorialmod.capybara_spawn_egg": "Capybara Spawn Egg",
+
+
+
+
+
+  "block.tutorialmod.bismuth_block": "Bismuth Block",
+  "block.tutorialmod.raw_bismuth_block": "Raw Bismuth Block",
+  "block.tutorialmod.bismuth_ore": "Bismuth Ore",
+  "block.tutorialmod.bismuth_deepslate_ore": "Bismuth Deepslate Ore",
+  "block.tutorialmod.bismuth_nether_ore": "Bismuth Nether Ore",
+  "block.tutorialmod.bismuth_end_ore": "Bismuth End Ore",
+
+
+
+
+
+
+
+
+
+  "block.tutorialmod.custom_portal": "Custom Portal",
+
+  "tab.tutorialmod.tutorial_mod_tab": "Tutorial Mod"
+
+}

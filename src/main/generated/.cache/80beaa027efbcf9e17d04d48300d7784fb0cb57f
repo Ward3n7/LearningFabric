@@ -1,0 +1,4 @@
+// 26.3	-999999999-01-01T00:00:00	Tutorial Mod/Tags for minecraft:block
+b10599a8a4b127d202b0fe00e56a7c959445707b data/minecraft/tags/block/mineable/pickaxe.json
+8af8c5d67666f24abed3acd01d8974a5ddb658ac data/minecraft/tags/block/needs_diamond_tool.json
+5e9ce3adf99c5aad40def4bf05635e9778cf00b1 data/minecraft/tags/block/needs_iron_tool.json

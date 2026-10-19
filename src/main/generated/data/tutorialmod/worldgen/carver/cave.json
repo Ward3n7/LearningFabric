@@ -1,0 +1,17 @@
+{
+  "type": "tutorialmod:giant_cavern",
+  "horizontal_radius": 34,
+  "noise_scale": 24,
+  "probability": 0.2,
+  "vertical_radius": 18,
+  "wall_roughness": 8,
+  "y": {
+    "type": "minecraft:uniform",
+    "max_inclusive": {
+      "absolute": -24
+    },
+    "min_inclusive": {
+      "absolute": -36
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "type": "minecraft:lerp",
+  "alpha": {
+    "type": "minecraft:mul",
+    "left": {
+      "type": "minecraft:mul",
+      "left": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:add",
+          "left": {
+            "type": "minecraft:mul",
+            "left": {
+              "type": "minecraft:clamp",
+              "input": "minecraft:overworld/temperature",
+              "max": 0.2,
+              "min": 0.15
+            },
+            "right": 20.000002
+          },
+          "right": -3.0000005
+        },
+        "right": {
+          "type": "minecraft:add",
+          "left": {
+            "type": "minecraft:mul",
+            "left": {
+              "type": "minecraft:clamp",
+              "input": "minecraft:overworld/temperature",
+              "max": 0.6,
+              "min": 0.55
+            },
+            "right": -19.999996
+          },
+          "right": 11.999998
+        }
+      },
+      "right": {
+        "type": "minecraft:add",
+        "left": {
+          "type": "minecraft:mul",
+          "left": {
+            "type": "minecraft:clamp",
+            "input": "minecraft:overworld/erosion",
+            "max": -0.7,
+            "min": -0.8
+          },
+          "right": -9.999998
+        },
+        "right": -6.9999986
+      }
+    },
+    "right": {
+      "type": "minecraft:mul",
+      "left": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:clamp",
+          "input": "minecraft:overworld/continents",
+          "max": 0.06,
+          "min": 0.0
+        },
+        "right": 16.666668
+      },
+      "right": {
+        "type": "minecraft:add",
+        "left": {
+          "type": "minecraft:mul",
+          "left": {
+            "type": "minecraft:clamp",
+            "input": "minecraft:overworld/ridges_folded",
+            "max": 0.25,
+            "min": 0.15
+          },
+          "right": 10.000001
+        },
+        "right": -1.5000002
+      }
+    }
+  },
+  "first": "tutorialmod:vanilla_offset_copy",
+  "second": "tutorialmod:mountain_offset"
+}

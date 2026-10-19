@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "tutorialmod:block/custom_portal_ns"
+    },
+    "axis=z": {
+      "model": "tutorialmod:block/custom_portal_ew"
+    }
+  }
+}

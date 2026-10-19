@@ -1,0 +1,7 @@
+{
+  "type": "tutorialmod:cave_noise",
+  "max_y": 30,
+  "min_y": -54,
+  "scale": 0.025,
+  "thickness": 0.08
+}
